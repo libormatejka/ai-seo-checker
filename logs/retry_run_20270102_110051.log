@@ -1,0 +1,17 @@
+2027-01-02 11:00:51,070 - retry_run - INFO - 🔄 RETRY RUN STARTED
+2027-01-02 11:00:51,071 - retry_run - INFO - 📋 Found 6 failed query attempts
+2027-01-02 11:00:51,071 - retry_run - INFO - 🎯 Unique query+provider combinations to retry: 6
+2027-01-02 11:00:52,884 - retry_run - INFO - ⚙️  Retrying: Která banka nabízí přefinancování půjčky?... with Gemini
+2027-01-02 11:01:00,055 - retry_run - INFO - ⚙️  Retrying: Jaké jsou nejlepší banky v ČR?... with Gemini
+2027-01-02 11:01:07,192 - retry_run - INFO - ⚙️  Retrying: Která banka nabízí půjčky?... with Gemini
+2027-01-02 11:01:14,324 - retry_run - INFO - ⚙️  Retrying: Která banka nabízí přefinancování půjčky?... with Perplexity
+2027-01-02 11:01:21,522 - retry_run - INFO - ⚙️  Retrying: Jaké jsou nejlepší banky v ČR?... with Perplexity
+2027-01-02 11:01:28,663 - retry_run - INFO - ⚙️  Retrying: Která banka nabízí půjčky?... with Perplexity
+2027-01-02 11:01:35,794 - retry_run - INFO - 💾 Saved 6 still-failing queries
+2027-01-02 11:01:35,794 - retry_run - INFO - ============================================================
+2027-01-02 11:01:35,795 - retry_run - INFO - ✅ RETRY RUN COMPLETED
+2027-01-02 11:01:35,795 - retry_run - INFO - 📊 Attempted: 6
+2027-01-02 11:01:35,795 - retry_run - INFO - ✅ Recovered: 0
+2027-01-02 11:01:35,795 - retry_run - INFO - ❌ Still failing: 6
+2027-01-02 11:01:35,795 - retry_run - WARNING - ⚠️  6 queries still failing
+2027-01-02 11:01:35,795 - retry_run - INFO - ============================================================
